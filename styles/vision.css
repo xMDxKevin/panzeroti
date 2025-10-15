@@ -1,0 +1,52 @@
+
+
+
+.RCF {
+  display: flex;
+  justify-content: center; 
+  align-items: stretch;      
+  width: 1200px;
+  margin: 0 auto;
+}
+
+
+.fotomar {
+  height: 480px;
+  width: auto;
+  display: block;
+}
+
+
+.divtext {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #64b5d8;
+  height: 480px;              
+  text-align: center;
+}
+
+
+.textocen{
+  background: transparent;   
+  width: 90%;
+}
+.titulo{
+  background: transparent;   
+  width: 100%;
+  margin-top: 70px;
+
+}
+
+
+h1 {
+  color: #25235f;
+  font-size: 75px;
+  margin-top: -50px;
+}
+
+p{
+  color: #25235f;
+  font-size: 40px;
+}

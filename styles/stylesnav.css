@@ -1,0 +1,42 @@
+
+body{
+    margin: 0;
+    background-color: #6d93a2; 
+    font-family: "Poiret One", sans-serif;
+}
+
+#navv
+{
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+}
+
+#logo
+{
+    display: flex;
+    align-items: center;
+    margin-right: 80px;
+    margin-left: 90px;
+}
+
+#logoimg
+{
+    width: 110px;
+}
+
+#links
+{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 140px;
+    
+}
+a{
+        text-decoration: none;
+        font-size: 20px;
+        font-weight: bold;
+}
+

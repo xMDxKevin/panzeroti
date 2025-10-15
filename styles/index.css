@@ -1,0 +1,19 @@
+
+.fotomar{
+    position: relative;
+    display: flex;
+    justify-content: center;     
+    width: 1200px;
+    margin: 0 auto;
+    height: 480px;
+}
+.titulo{
+    position: absolute;
+    top: 50%;                 
+    left: 50%;                
+    transform: translate(-50%, -50%);
+    color: white;            
+    text-align: center;
+    font-size: 60px;
+
+}
